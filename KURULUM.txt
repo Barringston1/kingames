@@ -1,0 +1,32 @@
+BarringstoN — MOBİL SÜRÜM (v0.18)
+=================================
+
+NASIL ÇALIŞIR?
+Bu klasör, internette bir adrese koyulunca telefonda uygulama gibi açılan bir web oyunudur (PWA).
+Telefona "dosya olarak" kurulmaz; bir kere internete yükleyip linki arkadaşlarına atarsın.
+
+1) İNTERNETE KOY (ücretsiz, 2 dakika) — şunlardan biri yeterli:
+   • Netlify Drop: https://app.netlify.com/drop  → bu klasörün içindekileri (index.html'nin
+     olduğu klasörü) sayfaya sürükle-bırak. Sana https://....netlify.app linki verir.
+   • GitHub Pages: yeni bir repo aç, bu klasörün içindekileri yükle, Settings → Pages →
+     Branch: main → Save. Linki: https://KULLANICI.github.io/REPO/
+   • Cloudflare Pages / Vercel de aynı şekilde çalışır.
+   (Dosya:// ile doğrudan açmak çalışmaz; oyunun "https" adresinde durması gerekir.)
+
+2) LİNKİ ARKADAŞLARINA AT. Telefonda açınca:
+   • Android (Chrome): ⋮ menü → "Uygulamayı yükle" / "Ana ekrana ekle".
+   • iPhone (Safari): Paylaş düğmesi → "Ana Ekrana Ekle".
+   Ana ekrandaki simgeden açınca tam ekran, yatay modda oynanır.
+   İlk açılışta internet gerekir (oyun motoru indirilir); sonrasında internetsiz de açılır.
+
+3) KONTROLLER
+   • Sol yarıda parmağını sürükle: hareket (hafif itersen yürür)
+   • Büyük ⚔ düğmesi: saldırı (basılı tut) — en yakın düşmana otomatik nişan alır
+   • Çevresindeki 5 düğme: yetenekler (üzerindeki sayı bekleme süresi)
+   • 💨 kaçınma · ⚡ güçlü saldırı · 🐾 yoldaş yeteneği · ✋ etkileşim (yakınında NPC/sandık/kapı varken çıkar)
+   • Soldaki 4 düğme: iksirler · ☰ menü: envanter, karakter, harita, yoldaşlar, duraklat, tam ekran
+   • Envanterde eşyaya dokun: ayrıntı + Tak/Sat/Geliştir; çift dokunuş: tak/çıkar
+
+4) KAYITLAR telefonun tarayıcısında saklanır (her cihaz ayrı). Tarayıcı verisini/siteyi silme.
+
+5) YEREL DENEME (bilgisayarda): bu klasörde  python3 -m http.server 8000  →  http://localhost:8000/?mobile=1
